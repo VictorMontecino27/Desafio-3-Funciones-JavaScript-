@@ -1,0 +1,16 @@
+body { font-family: sans-serif; 
+    margin: 20px; }
+
+.caja { width: 200px; 
+    height: 80px; 
+    border: 1px 
+    solid #ccc;
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    cursor: pointer; }
+    
+.cuadro { width: 200px; 
+    height: 200px; 
+    margin: 6px; 
+    display: inline-block; }
